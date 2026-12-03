@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Playwright artifacts and reports
+test-results/
+playwright-report/
+reports/
+blob-report/
+
+# TypeScript / OS / Editor
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+

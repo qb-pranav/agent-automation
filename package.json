@@ -1,0 +1,20 @@
+{
+  "name": "sample-automation",
+  "version": "1.0.0",
+  "description": "Lightweight Playwright TypeScript Page Object Model automation framework for SauceDemo",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:auth": "playwright test tests/auth.spec.ts",
+    "test:inventory": "playwright test tests/inventory.spec.ts",
+    "test:single": "playwright test -g",
+    "report": "playwright show-report reports/html",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^20.17.0",
+    "dotenv": "^16.4.7",
+    "typescript": "^5.7.0"
+  }
+}
