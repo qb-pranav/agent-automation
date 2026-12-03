@@ -32,6 +32,17 @@ test.describe('Authentication', () => {
     );
   });
 
+  test('empty credentials display required username error', async ({
+    loginPage,
+  }) => {
+    await loginPage.login('', '');
+
+    await expect(loginPage.errorBanner).toBeVisible();
+    await expect(loginPage.errorBanner).toHaveText(
+      testData.messages.usernameRequiredError,
+    );
+  });
+
   test('locked-out user login displays locked-out error', async ({
     loginPage,
   }) => {
